@@ -4,6 +4,11 @@
 
 using namespace std;
 
+enum SEX{
+    MALE,
+    FEMALE
+};
+
 enum PRODUCT_CATEGORY{
     CHARGER,
     CABLE,
@@ -33,6 +38,8 @@ struct Product{
 void addProduct(Product productData[], int &count);
 void displayProducts(Product productData[], int &count);
 void searchProduct(Product productData[], int &count);
+void sortProducts(Product productData[], int &count);
+void updateProduct(Product productData[], int &count);
 void mainMenu(Product productData[], int &count);
 
 
