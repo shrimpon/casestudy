@@ -4,11 +4,6 @@
 
 using namespace std;
 
-enum SEX{
-    MALE,
-    FEMALE
-};
-
 enum PRODUCT_CATEGORY{
     CHARGER,
     CABLE,
